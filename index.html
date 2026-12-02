@@ -1,0 +1,1245 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>歌舞团下流舞蹈_歌舞团下流舞蹈视频_歌舞团下流舞蹈表演</title>
+<meta name="description" content="舞界线是专注歌舞团下流舞蹈内容的原创视频品牌官方网站，提供高清正版歌舞团下流舞蹈视频、专业创作者社区与品质内容生态，值得信赖的歌舞团下流舞蹈平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1426'/%3E%3Ccircle cx='32' cy='24' r='9' fill='%23ff4d6d'/%3E%3Cpath d='M18 52c0-9 6-15 14-15s14 6 14 15z' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f3ee;
+  --ink:#1d1a22;
+  --ink-soft:#5a5464;
+  --line:#e2d8cf;
+  --card:#fffdfa;
+  --amber:#ff7a3d;
+  --amber-deep:#d95a1e;
+  --amber-soft:#ffe6d6;
+  --gold:#f2b544;
+  --night:#221a2e;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,40,25,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.nowrap{white-space:nowrap}
+
+/* ---------- 公告条 + 页头 吸顶 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#2a2036,#3a2742 60%,#4a2c38);
+  color:#ffe9dd;
+  font-size:13.5px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding:9px 0;overflow:hidden}
+.topbar-tag{
+  flex:0 0 auto;background:var(--amber);color:#2a1200;font-weight:700;
+  padding:1px 9px;border-radius:20px;font-size:12px;letter-spacing:.5px;
+}
+.topbar-msg{flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.95}
+.topbar-msg b{color:#ffd166;font-weight:600}
+.topbar-link{flex:0 0 auto;font-size:12.5px;padding:3px 10px;border:1px solid rgba(255,255,255,.25);border-radius:20px;transition:.2s}
+.topbar-link:hover{background:rgba(255,255,255,.12)}
+
+header.site-head{
+  position:sticky;top:38px;z-index:55;
+  background:rgba(247,243,238,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:40px;height:40px;border-radius:12px;
+  background:conic-gradient(from 210deg,var(--amber),var(--gold),var(--amber-deep),var(--amber));
+  display:grid;place-items:center;color:#2a1200;font-weight:800;font-size:17px;
+  box-shadow:0 6px 16px rgba(217,90,30,.28);
+}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:1px}
+.brand-sub{font-size:11px;color:var(--ink-soft);letter-spacing:2px;margin-top:-4px}
+nav.main-nav{display:flex;gap:4px;flex:1 1 auto;flex-wrap:wrap}
+nav.main-nav a{
+  padding:7px 12px;border-radius:10px;font-size:14.5px;color:var(--ink-soft);transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--amber-soft);color:var(--amber-deep);font-weight:600}
+.search-box{position:relative;flex:0 0 240px}
+.search-box input{
+  width:100%;padding:9px 38px 9px 14px;border-radius:22px;border:1px solid var(--line);
+  background:var(--card);font-size:13.5px;outline:none;transition:.2s;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--amber);box-shadow:0 0 0 3px rgba(255,122,61,.14)}
+.search-box .sicon{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:var(--ink-soft);font-size:14px;pointer-events:none}
+.search-feedback{
+  position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--card);
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:10px 12px;font-size:13px;color:var(--ink-soft);display:none;z-index:80;
+}
+.search-feedback.show{display:block}
+.search-feedback b{color:var(--amber-deep)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:7px 12px;font-size:14px;color:var(--ink);
+}
+.mobile-nav{display:none;border-top:1px dashed var(--line);padding:10px 0 14px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:9px 4px;font-size:15px;border-bottom:1px solid rgba(0,0,0,.04)}
+
+/* anchors offset */
+section[id]{scroll-margin-top:120px}
+
+/* ---------- 首屏 ---------- */
+.hero{padding:52px 0 40px;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:-60px auto auto -120px;width:420px;height:420px;
+  background:radial-gradient(circle,rgba(255,122,61,.16),transparent 68%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:2px;
+  color:var(--amber-deep);font-weight:700;background:var(--amber-soft);
+  padding:5px 14px;border-radius:20px;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(34px,4.6vw,56px);line-height:1.14;margin:0 0 18px;
+  letter-spacing:1px;font-weight:900;
+}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(120deg,var(--amber-deep),var(--gold));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:16px;color:var(--ink-soft);max-width:560px;margin:0 0 22px}
+.hero-intro{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);
+  border-radius:0 14px 14px 0;padding:16px 18px;font-size:14.5px;color:#463f4f;margin-bottom:24px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;border-radius:26px;padding:11px 22px;
+  font-size:14.5px;font-weight:600;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--amber),var(--amber-deep));color:#fff;box-shadow:0 10px 22px rgba(217,90,30,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(217,90,30,.34)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber-deep)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+}
+.stat b{display:block;font-size:24px;color:var(--amber-deep);line-height:1.2;letter-spacing:.5px}
+.stat span{font-size:12.5px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:var(--night)}
+.hero-visual img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:26px;background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);display:flex;gap:10px;align-items:center;
+}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(255,122,61,.2)}
+.hero-badge small{display:block;font-size:11.5px;color:var(--ink-soft)}
+.hero-badge b{font-size:14px}
+.play-chip{
+  position:absolute;top:16px;right:16px;background:rgba(20,14,26,.62);color:#fff;
+  font-size:12.5px;padding:5px 12px;border-radius:20px;backdrop-filter:blur(4px);
+}
+
+/* ---------- 区块通用 ---------- */
+.section{padding:54px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.sec-tag{font-size:12.5px;letter-spacing:3px;color:var(--amber-deep);font-weight:700;margin-bottom:6px}
+.sec-head h2{font-size:clamp(24px,2.6vw,32px);margin:0;line-height:1.25;font-weight:800}
+.sec-head p{margin:6px 0 0;color:var(--ink-soft);font-size:14.5px;max-width:620px}
+.sec-link{font-size:14px;color:var(--amber-deep);font-weight:600;border-bottom:1px solid transparent;transition:.2s}
+.sec-link:hover{border-color:var(--amber-deep)}
+
+/* ---------- 焦点内容 ---------- */
+.focus-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;align-items:start}
+.focus-main{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.focus-main figure{margin:0;position:relative}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.focus-main .body{padding:20px 22px 22px}
+.focus-main h3{margin:0 0 10px;font-size:22px;line-height:1.35}
+.focus-main p{margin:0 0 14px;color:var(--ink-soft);font-size:14.5px}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px 16px;font-size:12.5px;color:var(--ink-soft);align-items:center}
+.tag{
+  display:inline-block;background:var(--amber-soft);color:var(--amber-deep);
+  font-size:12px;padding:2px 10px;border-radius:20px;font-weight:600;
+}
+.tag.gray{background:#efeae3;color:#6f6877}
+.focus-side{display:flex;flex-direction:column;gap:14px}
+.mini-card{
+  display:grid;grid-template-columns:96px 1fr;gap:14px;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:12px;transition:.22s;
+}
+.mini-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(255,122,61,.45)}
+.mini-card img{width:96px;height:72px;object-fit:cover;border-radius:10px}
+.mini-card h4{margin:0 0 4px;font-size:15px;line-height:1.4}
+.mini-card p{margin:0;font-size:12.5px;color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* ---------- 视频列表 ---------- */
+.video-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.video-item{
+  display:grid;grid-template-columns:1fr auto;gap:18px;padding:18px 4px;border-bottom:1px solid var(--line);
+  transition:.2s;align-items:center;
+}
+.video-item:hover{background:rgba(255,230,214,.34)}
+.video-item h3{margin:0 0 6px;font-size:17.5px}
+.video-item p{margin:0 0 8px;font-size:13.5px;color:var(--ink-soft);max-width:720px}
+.video-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.video-stats{font-size:12.5px;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:14px}
+.video-ops{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.op-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:20px;
+  padding:6px 12px;font-size:12.5px;color:var(--ink-soft);transition:.2s;white-space:nowrap;
+}
+.op-btn:hover{border-color:var(--amber);color:var(--amber-deep)}
+.op-btn.liked{background:var(--amber-soft);border-color:var(--amber);color:var(--amber-deep);font-weight:700}
+.op-btn.saved{background:#fff3cf;border-color:var(--gold);color:#8a5b05;font-weight:700}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:12px;transition:.22s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic-status{font-size:12px;color:#1f7a4d;background:#e2f5ea;padding:2px 10px;border-radius:20px;align-self:flex-start;font-weight:600}
+.topic-status.hot{color:#a13a12;background:#ffe6d6}
+.topic-card h3{margin:0;font-size:19px;line-height:1.35}
+.topic-card>p{margin:0;font-size:13.5px;color:var(--ink-soft)}
+.topic-items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;border-top:1px dashed var(--line);padding-top:12px}
+.topic-items li{font-size:13.5px;display:flex;gap:8px;color:#3f3948}
+.topic-items li::before{content:"▸";color:var(--amber);flex:0 0 auto}
+
+/* ---------- 关键词解析 ---------- */
+.parse-wrap{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:34px clamp(20px,4vw,48px);box-shadow:var(--shadow);
+}
+.parse-wrap h3{font-size:19px;margin:26px 0 8px;color:var(--amber-deep)}
+.parse-wrap h3:first-of-type{margin-top:14px}
+.parse-wrap p{margin:0 0 12px;color:#403a4b;font-size:14.8px;text-align:justify}
+.parse-note{
+  margin-top:22px;background:var(--amber-soft);border-radius:14px;padding:14px 18px;
+  font-size:13.5px;color:#7a3a10;
+}
+
+/* ---------- 创作者 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  display:grid;grid-template-columns:72px 1fr;gap:16px;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:.22s;
+}
+.author-card:hover{border-color:rgba(255,122,61,.45);box-shadow:var(--shadow)}
+.avatar{
+  width:72px;height:72px;border-radius:50%;display:grid;place-items:center;
+  font-weight:800;font-size:24px;color:#fff;letter-spacing:1px;flex:0 0 auto;
+}
+.author-card h3{margin:0 0 3px;font-size:17px}
+.author-field{font-size:12.5px;color:var(--amber-deep);font-weight:600;margin-bottom:6px}
+.author-nums{font-size:12px;color:var(--ink-soft);display:flex;gap:14px;margin-bottom:8px}
+.author-bio{font-size:13.5px;color:#4a4453;margin:0 0 10px}
+.author-actions{display:flex;gap:8px}
+.author-actions .op-btn{padding:4px 12px;font-size:12px}
+
+/* ---------- 评论 ---------- */
+.comment-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment-card{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+}
+.comment-top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.comment-top .cavatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-size:13px;font-weight:700;color:#fff;
+}
+.comment-top b{font-size:14px}
+.comment-top span{font-size:12px;color:var(--ink-soft);margin-left:auto}
+.comment-card p{margin:0;font-size:13.8px;color:#453f50}
+.comment-card .cstars{color:var(--gold);font-size:13px;margin-top:8px;letter-spacing:2px}
+.quote-card{
+  grid-column:1/-1;background:linear-gradient(120deg,#2a2036,#3d2a3a);color:#ffe9dd;
+  border-radius:16px;padding:22px 26px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;
+}
+.quote-card blockquote{margin:0;font-size:16.5px;line-height:1.6;flex:1 1 460px}
+.quote-card cite{font-style:normal;font-size:13px;color:#ffcba6;display:block;margin-top:6px}
+.quote-score{display:flex;flex-direction:column;gap:4px;align-items:center}
+.quote-score b{font-size:34px;color:#ffd166;line-height:1}
+.quote-score small{font-size:12px;color:#e3c6b6}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:10px;max-width:900px}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:0 18px;
+  transition:.2s;
+}
+details.faq[open]{border-color:rgba(255,122,61,.5);box-shadow:var(--shadow)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:15px 0;font-size:15px;font-weight:600;
+  display:flex;align-items:center;gap:10px;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{
+  content:"+";width:22px;height:22px;flex:0 0 auto;border-radius:50%;
+  background:var(--amber-soft);color:var(--amber-deep);display:grid;place-items:center;
+  font-weight:800;font-size:14px;transition:.2s;
+}
+details.faq[open] summary::before{content:"−";background:var(--amber);color:#fff}
+details.faq .faq-body{padding:0 0 16px 32px;font-size:14px;color:var(--ink-soft)}
+
+/* ---------- 动态 / 合作 ---------- */
+.dyn-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+.dyn-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.dyn-list li{
+  display:grid;grid-template-columns:96px 1fr;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line);
+}
+.dyn-date{font-size:12.5px;color:var(--amber-deep);font-weight:700;letter-spacing:.5px}
+.dyn-list h4{margin:0 0 3px;font-size:15px}
+.dyn-list p{margin:0;font-size:13px;color:var(--ink-soft)}
+.partner-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.partner-box h3{margin:0 0 14px;font-size:17px}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.partner{
+  border:1px solid var(--line);border-radius:10px;padding:12px 10px;font-size:13px;
+  display:flex;align-items:center;gap:8px;background:#fdf7f0;color:#4b4455;font-weight:600;
+}
+.partner i{width:22px;height:22px;border-radius:6px;display:block;flex:0 0 auto}
+
+/* ---------- 页脚 ---------- */
+footer.site-foot{
+  background:var(--night);color:#cdbfd2;margin-top:30px;padding:46px 0 26px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-bottom:30px}
+.site-foot h4{color:#fff;font-size:15px;margin:0 0 12px}
+.site-foot p{font-size:13px;margin:0 0 10px;line-height:1.8;color:#b3a4bb}
+.site-foot a{color:#cdbfd2;font-size:13px;display:block;padding:3px 0;transition:.2s}
+.site-foot a:hover{color:var(--gold)}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:18px;font-size:12.5px;color:#8f8099;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+
+/* ---------- 回到顶部 / Toast ---------- */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(120deg,var(--amber),var(--amber-deep));color:#fff;border:none;
+  font-size:18px;box-shadow:0 10px 22px rgba(217,90,30,.34);display:none;z-index:70;
+}
+.to-top.show{display:block}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;
+  background:#221a2e;color:#ffe9dd;padding:11px 22px;border-radius:24px;font-size:13.5px;
+  z-index:90;transition:.28s;pointer-events:none;box-shadow:0 12px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- modal ---------- */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,14,26,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:20px;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:460px;width:100%;padding:26px;
+  box-shadow:0 30px 60px rgba(0,0,0,.35);position:relative;
+}
+.modal h3{margin:0 0 10px;font-size:19px}
+.modal p{margin:0 0 16px;font-size:14px;color:var(--ink-soft)}
+.modal label{display:block;font-size:13px;margin-bottom:5px;color:#4a4453;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;
+  font-family:inherit;font-size:14px;margin-bottom:12px;outline:none;background:#fff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.modal-close{
+  position:absolute;right:14px;top:12px;border:none;background:none;font-size:20px;color:var(--ink-soft);
+}
+.modal .btn{width:100%;justify-content:center}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr 1fr}
+  .dyn-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main-nav{display:none}
+  .nav-toggle{display:block;margin-left:auto}
+  .search-box{flex:1 1 auto;order:5;min-width:180px}
+  .head-inner{flex-wrap:wrap;gap:12px}
+  header.site-head{top:34px}
+}
+@media (max-width:680px){
+  .author-grid,.comment-layout,.topic-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .video-item{grid-template-columns:1fr;gap:10px}
+  .video-ops{justify-content:flex-start}
+  .topbar .wrap{padding:7px 0}
+  .topbar-msg{font-size:12.5px}
+  .hero{padding:34px 0 26px}
+  .section{padding:38px 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="topbar-tag">官方发布</span>
+    <span class="topbar-msg"><b>12月更新：</b>「幕间视线」歌舞团下流舞蹈影像企划第二季上线，新增 12 支高清正版舞蹈短片与 3 场直播回放；创作挑战赛报名通道同步开启。</span>
+    <a class="topbar-link" href="#topics">查看企划</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">舞</span>
+      <span>
+        <span class="brand-name">舞界线</span>
+        <span class="brand-sub">DANCE LINE</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="#focus" class="active">焦点内容</a>
+      <a href="#videos">视频</a>
+      <a href="#topics">专题企划</a>
+      <a href="#parse">关键词解析</a>
+      <a href="#authors">创作者</a>
+      <a href="#comments">口碑</a>
+      <a href="#faq">帮助</a>
+    </nav>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="搜索歌舞团下流舞蹈视频 / 创作者" aria-label="站内搜索">
+      <span class="sicon">⌕</span>
+      <div class="search-feedback" id="searchFeedback"></div>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false">菜单 ☰</button>
+  </div>
+  <div class="wrap mobile-nav" id="mobileNav">
+    <a href="#focus">焦点内容</a>
+    <a href="#videos">视频内容</a>
+    <a href="#topics">专题企划</a>
+    <a href="#parse">关键词解析</a>
+    <a href="#authors">创作者矩阵</a>
+    <a href="#comments">用户口碑</a>
+    <a href="#faq">帮助中心</a>
+    <a href="#contact">联系与投稿</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- S2 + M1 品牌首屏 -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-kicker">官网 · 原创舞蹈影像平台</span>
+      <h1>歌舞团下流舞蹈 · 舞界线<em>官方网站</em></h1>
+      <p class="hero-lead">以专业镜头记录舞台之外的肢体表达，用原创、正版、高清的视频内容构建歌舞团下流舞蹈的创作者社区与内容生态。</p>
+      <div class="hero-intro">
+        舞界线是一家深耕舞蹈影像垂直领域的视频品牌企业，我们聚焦歌舞团下流舞蹈这一细分题材，为编导、演员、舞评人与影像创作者提供展示与交流的平台。平台持续运营原创短片、幕后纪实、动作解析与访谈栏目，以真实、温暖、有力量的影像陪伴每一位热爱肢体叙事的人。
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#videos">观看精选视频</a>
+        <a class="btn btn-ghost" href="#authors">认识创作者</a>
+        <button class="btn btn-ghost" data-open="submitModal">我要投稿</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b data-count="1286">0</b><span>正版高清短片</span></div>
+        <div class="stat"><b data-count="327">0</b><span>合作创作者</span></div>
+        <div class="stat"><b data-count="98">0</b><span>口碑好评率 %</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <figure>
+        <img alt="歌舞团下流舞蹈演员在暖光舞台上完成大幅肢体旋身的瞬间" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 640'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23241a2e'/%3E%3Cstop offset='.55' stop-color='%23402a34'/%3E%3Cstop offset='1' stop-color='%23572f28'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='.5' cy='.38' r='.5'%3E%3Cstop offset='0' stop-color='%23ffb066' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23ffb066' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='640' fill='url(%23bg)'/%3E%3Cellipse cx='400' cy='240' rx='320' ry='210' fill='url(%23glow)'/%3E%3Cg stroke='%23ffd166' stroke-opacity='.5' stroke-width='3' fill='none'%3E%3Cpath d='M80 520 Q260 400 300 250'/%3E%3Cpath d='M720 500 Q560 420 520 260'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='400' cy='196' r='34' fill='%23ffcf9e'/%3E%3Cpath d='M400 232 q-58 16 -66 96 q-6 70 20 150 l46 0 q-16 -78 -6 -132 q6 -34 30 -34 q26 0 32 40 q8 62 -6 126 l46 0 q24 -92 12 -152 q-14 -80 -80 -96z' fill='%23ff8a4c'/%3E%3Cpath d='M368 300 q-78 -6 -118 -70 q-12 26 22 74 q34 48 96 44z' fill='%23ffb066'/%3E%3Cpath d='M436 296 q80 -22 108 -100 q20 26 -6 82 q-28 58 -102 66z' fill='%23ffe0b8'/%3E%3Cpath d='M356 470 q20 42 44 44 q22 -2 42 -44z' fill='%23ffd166'/%3E%3C/g%3E%3Cg fill='%23ffd166' fill-opacity='.7'%3E%3Ccircle cx='150' cy='130' r='4'/%3E%3Ccircle cx='660' cy='180' r='6'/%3E%3Ccircle cx='700' cy='420' r='4'/%3E%3Ccircle cx='120' cy='410' r='5'/%3E%3C/g%3E%3Crect x='0' y='600' width='800' height='40' fill='%231a1426' fill-opacity='.6'/%3E%3C/svg%3E">
+        <span class="play-chip">▶ 04:36 高清正版</span>
+      </figure>
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span><small>本周首播</small><b>《幕间视线·第二季》</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="section" id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">FOCUS · 焦点</div>
+        <h2>歌舞团下流舞蹈的本周焦点内容</h2>
+        <p>由编辑部与创作者共同选出的高品质歌舞团下流舞蹈影像，聚焦动作语言、舞台调度与幕后真实。</p>
+      </div>
+      <a class="sec-link" href="#videos">全部视频 →</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-main">
+        <figure>
+          <img alt="歌舞团下流舞蹈演练现场中演员在地面滚动伸展的长镜头" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%231f1a26'/%3E%3Cstop offset='1' stop-color='%234a2f2a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='url(%23a)'/%3E%3Cpath d='M0 430 L240 360 L480 420 L720 340 L960 410 L960 540 L0 540Z' fill='%23f2b544' fill-opacity='.18'/%3E%3Cg fill='none' stroke='%23ff9a5c' stroke-width='14' stroke-linecap='round'%3E%3Cpath d='M330 300 q80 -90 170 -20 q80 60 150 -10'/%3E%3C/g%3E%3Ccircle cx='330' cy='300' r='34' fill='%23ffd166'/%3E%3Ccircle cx='650' cy='270' r='30' fill='%23ff8a4c'/%3E%3Cpath d='M430 380 q110 -60 200 10 q-90 70 -200 -10z' fill='%23ffe0b8' fill-opacity='.8'/%3E%3Cg stroke='%23ffffff' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M60 90 H900'/%3E%3Cpath d='M60 460 H900'/%3E%3C/g%3E%3C/svg%3E">
+        </figure>
+        <div class="body">
+          <div class="video-tags"><span class="tag">幕后纪实</span><span class="tag gray">动作解析</span></div>
+          <h3>《幕间视线》第一集：一段八分钟群舞如何被拆解成三十六个情绪节点</h3>
+          <p>编导林砚把歌舞团下流舞蹈的排练厅当作叙事现场，用低机位与自然光记录演员从僵硬到松弛的过程。片中完整呈现了托举、翻越与地面调度三段结构，并附带逐拍标注，是理解这一题材肢体语言的优质入门影像。</p>
+          <div class="meta-row">
+            <span>作者：林砚</span><span>播放 42.6 万</span><span>点赞 1.8 万</span><span>收藏 9204</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="focus-side">
+        <article class="mini-card">
+          <img alt="歌舞团下流舞蹈演员在窄巷中练习转身的纪实画面" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 240'%3E%3Crect width='320' height='240' fill='%232b2233'/%3E%3Crect x='0' y='170' width='320' height='70' fill='%23433434'/%3E%3Cpath d='M40 170 L80 60 L120 170Z' fill='%23f2b544' fill-opacity='.35'/%3E%3Ccircle cx='170' cy='110' r='18' fill='%23ffcf9e'/%3E%3Cpath d='M170 128 q-26 20 -20 60 l44 0 q6 -40 -24 -60z' fill='%23ff7a3d'/%3E%3Cpath d='M150 150 q-40 -10 -48 -44' stroke='%23ffd166' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Cpath d='M192 152 q38 -14 44 -50' stroke='%23ffe0b8' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+          <div>
+            <h4>巷口练习室：城区舞者的碎片时间</h4>
+            <p>用三个机位记录演员在非标准场地完成歌舞团下流舞蹈片段的日常。</p>
+          </div>
+        </article>
+        <article class="mini-card">
+          <img alt="歌舞团下流舞蹈排练厅镜面反射与演员剪影的组合画面" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 240'%3E%3Crect width='320' height='240' fill='%231b1b24'/%3E%3Crect x='18' y='28' width='284' height='184' rx='8' fill='%232f2b3c'/%3E%3Cg fill='%23ff8a4c' fill-opacity='.85'%3E%3Ccircle cx='110' cy='100' r='16'/%3E%3Ccircle cx='210' cy='96' r='14'/%3E%3C/g%3E%3Cpath d='M96 118 q-12 34 0 64 h32 q-14 -40 0 -64z' fill='%23ffb066'/%3E%3Cpath d='M198 112 q-14 36 2 70 h30 q-18 -42 -2 -70z' fill='%23ffd166'/%3E%3Cpath d='M0 200 H320' stroke='%23ffffff' stroke-opacity='.15'/%3E%3C/svg%3E">
+          <div>
+            <h4>镜面之外：排练厅里的六个小动作</h4>
+            <p>上妆、绑带、压腿、对光、默数、深呼吸，构成舞台前的全部仪式。</p>
+          </div>
+        </article>
+        <article class="mini-card">
+          <img alt="歌舞团下流舞蹈评述栏目主播对谈的场景插画" src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 240'%3E%3Crect width='320' height='240' fill='%23f7efe2'/%3E%3Crect x='26' y='132' width='268' height='76' rx='10' fill='%23e9d9c5'/%3E%3Crect x='60' y='78' width='70' height='54' rx='8' fill='%23ff7a3d'/%3E%3Crect x='190' y='78' width='70' height='54' rx='8' fill='%23f2b544'/%3E%3Ccircle cx='95' cy='54' r='18' fill='%23c98a5a'/%3E%3Ccircle cx='225' cy='54' r='18' fill='%238f6f8f'/%3E%3Cpath d='M78 106 q16 -22 34 0z' fill='%232b2233'/%3E%3Cpath d='M208 106 q16 -22 34 0z' fill='%232b2233'/%3E%3C/svg%3E">
+          <div>
+            <h4>对谈：怎样才算“有分寸”的肢体表达</h4>
+            <p>三位舞评人围绕边界、审美与编排伦理展开的五十分钟对话。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 + M3 视频内容 -->
+<section class="section" id="videos" style="background:#fbf7f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">VIDEO · 视频库</div>
+        <h2>歌舞团下流舞蹈高清视频精选</h2>
+        <p>全部为平台原创与授权正版内容，支持高清观看、收藏与分享。列表持续更新中。</p>
+      </div>
+      <a class="sec-link" href="#topics">按专题浏览 →</a>
+    </div>
+
+    <div class="video-list">
+      <article class="video-item">
+        <div>
+          <h3>《地面流线》：一段关于重心与呼吸的歌舞团下流舞蹈独白</h3>
+          <p>舞者许棠以单人形式完成九分钟地面动作，镜头贴着地板移动，把每一个起伏、每一次脊椎的卷曲都留在画框里。适合初学者观察重心转移的细节。</p>
+          <div class="video-tags"><span class="tag">教程干货</span><span class="tag gray">动作解析</span><span class="tag gray">高清</span></div>
+          <div class="video-stats"><span>作者：许棠</span><span>播放 21.3 万</span><span>点赞 8642</span><span>收藏 4310</span></div>
+        </div>
+        <div class="video-ops">
+          <button class="op-btn" data-like>♡ 点赞</button>
+          <button class="op-btn" data-save>☆ 收藏</button>
+          <button class="op-btn" data-share="地面流线">分享</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <h3>《折返》：群舞调度中的三组镜像结构</h3>
+          <p>编导用三个月时间打磨的群舞作品，片中标注了对角线交叉、镜像与错位三种调度。画面采用双机位同步，便于逐帧比对各组舞者的响应时间。</p>
+          <div class="video-tags"><span class="tag">创作幕后</span><span class="tag gray">群舞</span></div>
+          <div class="video-stats"><span>作者：林砚</span><span>播放 18.7 万</span><span>点赞 6231</span><span>收藏 2988</span></div>
+        </div>
+        <div class="video-ops">
+          <button class="op-btn" data-like>♡ 点赞</button>
+          <button class="op-btn" data-save>☆ 收藏</button>
+          <button class="op-btn" data-share="折返">分享</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <h3>《旧剧场开灯》第一场：歌舞团下流舞蹈的二十年档案</h3>
+          <p>从九十年代的录像带到今天的 4K 拍摄，栏目组走访了三位退休演员，用档案影像与现场复排交替叙述，记录这一题材在舞台上留下的每一次尝试。</p>
+          <div class="video-tags"><span class="tag">人物访谈</span><span class="tag gray">档案</span><span class="tag gray">在地文化</span></div>
+          <div class="video-stats"><span>作者：旧剧场档案组</span><span>播放 15.2 万</span><span>点赞 5014</span><span>收藏 2660</span></div>
+        </div>
+        <div class="video-ops">
+          <button class="op-btn" data-like>♡ 点赞</button>
+          <button class="op-btn" data-save>☆ 收藏</button>
+          <button class="op-btn" data-share="旧剧场开灯">分享</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <h3>《十分钟热身课》：歌舞团下流舞蹈前必须完成的关节唤醒</h3>
+          <p>康复师与舞者共同设计的十分钟热身序列，覆盖颈椎、胸椎、髋与踝四个区域。每一步都有角度提示与常见错误对照，适合在家跟练。</p>
+          <div class="video-tags"><span class="tag">实用技巧</span><span class="tag gray">健康运动</span></div>
+          <div class="video-stats"><span>作者：白鹿工作室</span><span>播放 27.8 万</span><span>点赞 1.1 万</span><span>收藏 6821</span></div>
+        </div>
+        <div class="video-ops">
+          <button class="op-btn" data-like>♡ 点赞</button>
+          <button class="op-btn" data-save>☆ 收藏</button>
+          <button class="op-btn" data-share="十分钟热身课">分享</button>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <h3>《慢速回放》：把一支双人舞放慢四倍之后</h3>
+          <p>摄制组用 120 帧拍摄双人段落，再以四分之一速度回放，突出接触点上肌肉的细微张力。旁白由舞者本人录制，讲述每一次托举前的判断。</p>
+          <div class="video-tags"><span class="tag">深度测评</span><span class="tag gray">慢镜</span></div>
+          <div class="video-stats"><span>作者：沈无岸</span><span>播放 12.4 万</span><span>点赞 3980</span><span>收藏 2104</span></div>
+        </div>
+        <div class="video-ops">
+          <button class="op-btn" data-like>♡ 点赞</button>
+          <button class="op-btn" data-save>☆ 收藏</button>
+          <button class="op-btn" data-share="慢速回放">分享</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S4 专题企划 -->
+<section class="section" id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">SERIES · 专题</div>
+        <h2>歌舞团下流舞蹈专题企划与品牌故事</h2>
+        <p>以企划方式系统整理题材，每季更新。专题内的内容均由平台编辑部与创作者共同策划。</p>
+      </div>
+    </div>
+    <div class="topic-grid">
+      <article class="topic-card">
+        <span class="topic-status hot">更新中 · 每周三</span>
+        <h3>幕间视线 · 第二季</h3>
+        <p>把镜头对准舞台与后台之间的过渡地带，记录歌舞团下流舞蹈演员在灯光之外的准备与犹疑。</p>
+        <ul class="topic-items">
+          <li>第一集：八分钟群舞的三十六个情绪节点</li>
+          <li>第二集：镜面之外，排练厅里的六个小动作</li>
+          <li>第三集：一段双人舞的四次推翻重来</li>
+        </ul>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-status">已完结 · 12 支</span>
+        <h3>地面先于天空</h3>
+        <p>专注歌舞团下流舞蹈中的地面技法，从脊椎卷曲到重心转移，形成一套可循的动作观察笔记。</p>
+        <ul class="topic-items">
+          <li>脊椎七节：一段关于支撑的独白</li>
+          <li>重心练习：把速度降到自己能听见呼吸</li>
+          <li>地面流线的三种常见错误与修正</li>
+        </ul>
+      </article>
+
+      <article class="topic-card">
+        <span class="topic-status hot">征集中 · 报名开放</span>
+        <h3>城市折返 · 创作挑战赛</h3>
+        <p>面向全体创作者的歌舞团下流舞蹈短片征集，鼓励在非标准场地完成一次完整表达。</p>
+        <ul class="topic-items">
+          <li>投稿要求：3-8 分钟，原创正版，附创作说明</li>
+          <li>评选维度：动作完成度、影像语言、叙事诚意</li>
+          <li>入选作品将在官方发布页集中展映</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- M15 关键词解析 -->
+<section class="section" id="parse" style="background:#fbf7f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">INSIGHT · 深度解析</div>
+        <h2>歌舞团下流舞蹈：一个题材的语境、边界与观看方式</h2>
+        <p>平台编辑部整理的题材观察笔记，帮助观众与创作者建立更清晰的判断标准。</p>
+      </div>
+    </div>
+    <div class="parse-wrap">
+      <h3>一、题材语境：舞台传统与民间表达的交汇</h3>
+      <p>歌舞团下流舞蹈并不是一个严格的学术术语，而是在长期网络传播中形成的一种描述性说法。它指涉的往往是歌舞团体系内的演员，在正规舞台训练与商业演出之外，尝试以更贴近地面、更强调身体重量的方式完成表达。传统歌舞团的训练强调挺拔、舒展与集体整齐，而下流舞蹈的方向恰恰相反：重心下沉、脊椎卷曲、动作幅度压缩，舞者会主动把身体交给地板，用滚动、爬行、贴地伸展建立新的叙事。这种反差本身就构成了题材的张力，也是许多观众第一次看到相关影像时产生强烈印象的原因。平台在整理这类内容时，坚持把舞台传统作为参照系，先讲清楚它从哪里来，再讨论它走向哪里，避免让影像脱离语境成为孤立的猎奇画面。</p>
+      <p>在实际创作中，编导常把排练厅当作主要现场。排练厅的镜面、把杆、地胶与散落的护具，构成了比正式舞台更真实的视觉材料。演员在这里可以反复试错，也可以把疲惫、犹豫、争执留在镜头里。平台上线以来收到的投稿中，超过六成作品选择了非标准场地：巷口、天台、废弃剧场、地下车库。这些空间没有灯光设计，却有更直接的回声与温度，舞者的呼吸在画面里变得可被听见。这也是歌舞团下流舞蹈影像能够持续吸引观众的重要原因。</p>
+
+      <h3>二、边界讨论：分寸感来自编排而不是尺度</h3>
+      <p>围绕这一题材的讨论，最常出现的词是边界。平台的立场是清晰的：所有上线内容必须为原创或授权正版，必须尊重演员意愿，必须避免以身体为唯一卖点。真正决定作品品质的，是编排的完整度与镜头语言的分寸感，而不是动作幅度本身。一支好的歌舞团下流舞蹈短片，通常具备三个特征：动作有清晰的动机，镜头与动作形成对话而非猎奇，结尾留有余地而非情绪宣泄。平台在审核时会重点检查这三点，并在创作指南中向投稿者说明。</p>
+      <p>与此同时，观众也需要被引导。平台在每支视频下方设置了动作解析标签与创作说明入口，鼓励观众先理解再评价。评论区实行实名化表达规范，对恶意揣测演员动机的言论进行折叠。这些机制并不复杂，但持续执行之后，社区讨论的质量明显提升。很多资深观众会在评论里补充舞蹈史背景、比较不同编导的处理方式，形成了良性的内容生态。</p>
+
+      <h3>三、观看方式：从看热闹到看门道</h3>
+      <p>如果第一次接触歌舞团下流舞蹈，建议从三分钟以内的短片看起，重点关注舞者的重心位置与呼吸节奏。重心越低，动作越依赖核心力量，画面中身体与地面的接触面积也越大，这些都是可以观察的具体线索。进阶观看时可以留意镜头调度：手持跟拍强调临场感，固定机位强调构图，慢速回放则把注意力引向肌肉细节。平台在视频库中提供了标签筛选，观众可以按动作解析、幕后纪实、人物访谈等维度逐步深入。</p>
+      <p>对于希望自己尝试的创作者，平台的建议是先做十次一分钟的地面练习记录，再考虑完整作品。频繁记录能帮助舞者建立身体反馈，也能让镜头变成习惯。投稿入口常年开放，优秀作品会进入专题企划并获得官方推荐。我们相信，歌舞团下流舞蹈作为一个仍在生长的题材，需要更多耐心、更多真实记录，以及更成熟的行业观察。平台会持续投入资源，做好内容筛选、创作者支持与观众教育三件事。</p>
+
+      <h3>四、平台承诺：持续运营与品质把控</h3>
+      <p>舞界线自成立以来，坚持以垂直领域的深度运营替代泛内容扩张。每一支上线的歌舞团下流舞蹈视频都经过两轮审核：内容合规审核与影像品质审核。前者确认版权与演员授权，后者评估画质、声音与字幕的完成度。平台同时建立了创作者成长体系，新入驻作者会获得拍摄指引与剪辑建议，连续三个季度稳定更新的作者可申请成为签约创作者，获得设备支持与联合企划机会。这些工作不产生直接的流量回报，却是品牌口碑的基础。</p>
+      <p>我们也在尝试把线上社区与线下活动连接起来。每年春秋两季，平台会组织小规模的观影与工作坊，邀请编导、康复师与舞评人共同参与。活动不追求规模，而是希望让真正关心这一题材的人能够面对面交流。社会责任在这里不是一句口号，而是体现在每一次审核、每一份创作指南、每一场活动的具体安排中。未来平台会继续深耕歌舞团下流舞蹈这一垂直领域，用高清、专业、值得信赖的内容陪伴创作者成长。</p>
+
+      <div class="parse-note">阅读提示：本文为平台编辑部整理的题材观察，不构成对任何具体作品的评价。投稿与合作请联系官方渠道。</div>
+    </div>
+  </div>
+</section>
+
+<!-- S5 创作者矩阵 -->
+<section class="section" id="authors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">CREATORS · 创作者</div>
+        <h2>歌舞团下流舞蹈创作者矩阵</h2>
+        <p>来自编导、演员、舞评人与影像团队的四位代表创作者，持续为社区带来原创内容。</p>
+      </div>
+      <button class="btn btn-ghost" data-open="submitModal">申请成为创作者</button>
+    </div>
+    <div class="author-grid">
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff7a3d,#d95a1e)">林</div>
+        <div>
+          <h3>林砚</h3>
+          <div class="author-field">编导 · 群舞调度</div>
+          <div class="author-nums"><span>作品 46</span><span>粉丝 8.2 万</span></div>
+          <p class="author-bio">从业十一年，长期在歌舞团体系内做群舞编排。擅长把复杂调度拆解成可被镜头阅读的段落，作品强调结构感与留白，认为歌舞团下流舞蹈的核心是控制而非释放。</p>
+          <div class="author-actions">
+            <button class="op-btn" data-author="林砚：编导，代表作《幕间视线》第一集、《折返》。">查看简介</button>
+            <button class="op-btn" data-share="林砚的创作者主页">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#f2b544,#c98a5a)">许</div>
+        <div>
+          <h3>许棠</h3>
+          <div class="author-field">演员 · 地面技法</div>
+          <div class="author-nums"><span>作品 33</span><span>粉丝 6.5 万</span></div>
+          <p class="author-bio">职业舞者，主攻现代舞地面技术。镜头前的表达偏内敛，喜欢用呼吸控制节奏，常以单人作品呈现歌舞团下流舞蹈的细节层次，被观众称为“最会听自己身体的人”。</p>
+          <div class="author-actions">
+            <button class="op-btn" data-author="许棠：演员，代表作《地面流线》《重心练习》。">查看简介</button>
+            <button class="op-btn" data-share="许棠的创作者主页">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#2b2233,#4a2f2a)">沈</div>
+        <div>
+          <h3>沈无岸</h3>
+          <div class="author-field">影像 · 慢镜实验</div>
+          <div class="author-nums"><span>作品 58</span><span>粉丝 9.7 万</span></div>
+          <p class="author-bio">独立影像作者，专注舞蹈摄影与高速拍摄。作品常以慢速回放呈现肌肉张力，强调技术为叙事服务。其镜头语言被多个舞蹈工作坊用作教学素材。</p>
+          <div class="author-actions">
+            <button class="op-btn" data-author="沈无岸：影像作者，代表作《慢速回放》《折返》摄影。">查看简介</button>
+            <button class="op-btn" data-share="沈无岸的创作者主页">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar" style="background:linear-gradient(135deg,#8f6f8f,#5a5464)">白</div>
+        <div>
+          <h3>白鹿工作室</h3>
+          <div class="author-field">健康 · 热身与康复</div>
+          <div class="author-nums"><span>作品 41</span><span>粉丝 7.1 万</span></div>
+          <p class="author-bio">由康复师与舞者组成的小型团队，专注歌舞团下流舞蹈的训练安全。内容以实操序列为主，每个动作都配有角度提示与常见错误对照，强调长期可持续的身体使用方式。</p>
+          <div class="author-actions">
+            <button class="op-btn" data-author="白鹿工作室：康复团队，代表作《十分钟热身课》系列。">查看简介</button>
+            <button class="op-btn" data-share="白鹿工作室的创作者主页">分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S6 + M8 评论 -->
+<section class="section" id="comments" style="background:#fbf7f1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">REVIEWS · 口碑</div>
+        <h2>用户如何评价歌舞团下流舞蹈内容</h2>
+        <p>来自社区的真实短评与引用摘录，覆盖内容品质、观看体验与创作者互动。</p>
+      </div>
+    </div>
+    <div class="comment-layout">
+      <div class="quote-card">
+        <blockquote>
+          “第一次认真看完一支歌舞团下流舞蹈作品，是在这个平台。它没有把身体当作噱头，而是把每一次贴近地面的动作都讲清楚了来由。看完之后我去翻了动作解析，才知道原来重心和呼吸可以这样配合。”
+          <cite>—— 观众 周予，观看《地面流线》后留言</cite>
+        </blockquote>
+        <div class="quote-score"><b>4.9</b><small>综合评分</small></div>
+      </div>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#ff7a3d">陈</span><b>陈默</b><span>2 小时前</span></div>
+        <p>画质是真的好，高清版本能看清肩胛骨的移动，对学动作的人非常友好。</p>
+        <div class="cstars">★★★★★</div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#f2b544">顾</span><b>顾南枝</b><span>昨天</span></div>
+        <p>更喜欢幕后那一类内容，编导讲推翻重来的部分很真诚，不回避困难。希望多出一些长一点的访谈。</p>
+        <div class="cstars">★★★★☆</div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#5a5464">阿</span><b>阿砚的观众</b><span>3 天前</span></div>
+        <p>专题企划的整理做得很细，按季看下来能明显感觉到题材在进步。收藏夹里已经存了十几支。</p>
+        <div class="cstars">★★★★★</div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#8f6f8f">林</span><b>林间小径</b><span>4 天前</span></div>
+        <p>热身课救了我的膝盖。跟着做了两周，明显没那么僵。建议把角度提示做成可下载的卡片。</p>
+        <div class="cstars">★★★★★</div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#c98a5a">周</span><b>周末场记</b><span>5 天前</span></div>
+        <p>评论区氛围不错，讨论基本围绕动作和编排，很少见到恶意揣测演员的内容，这点很难得。</p>
+        <div class="cstars">★★★★☆</div>
+      </article>
+
+      <article class="comment-card">
+        <div class="comment-top"><span class="cavatar" style="background:#2b2233">叶</span><b>叶知秋</b><span>一周前</span></div>
+        <p>希望增加投屏比例适配，客厅看的时候画面边缘会被裁掉一点，其他都挺好。</p>
+        <div class="cstars">★★★☆☆</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S7 + M10 + M11 动态与合作 -->
+<section class="section" id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">NEWS · 动态</div>
+        <h2>企业动态与歌舞团下流舞蹈内容更新</h2>
+        <p>官方发布的最新资讯、栏目更新与合作信息，持续运营公开透明。</p>
+      </div>
+    </div>
+    <div class="dyn-grid">
+      <ul class="dyn-list">
+        <li>
+          <span class="dyn-date">2026.11.28</span>
+          <div><h4>「幕间视线」第二季第三集上线</h4><p>记录一段双人舞的四次推翻重来，附编导手记与排练时间线，可在专题页观看。</p></div>
+        </li>
+        <li>
+          <span class="dyn-date">2026.11.20</span>
+          <div><h4>创作挑战赛「城市折返」报名开启</h4><p>面向全体创作者征集 3-8 分钟原创短片，报名截止 2027 年 1 月 15 日。</p></div>
+        </li>
+        <li>
+          <span class="dyn-date">2026.11.12</span>
+          <div><h4>平台上线动作解析标签体系</h4><p>视频库新增按重心、呼吸、调度等维度筛选，帮助观众更系统地观看歌舞团下流舞蹈内容。</p></div>
+        </li>
+        <li>
+          <span class="dyn-date">2026.10.30</span>
+          <div><h4>秋季工作坊顺利举办</h4><p>编导、康复师与舞评人围绕编排伦理展开三小时对谈，完整记录已整理为专题。</p></div>
+        </li>
+      </ul>
+      <div class="partner-box">
+        <h3>合作品牌与伙伴</h3>
+        <div class="partner-grid">
+          <div class="partner"><i style="background:#ff7a3d"></i>城西排练厅</div>
+          <div class="partner"><i style="background:#f2b544"></i>旧剧场档案计划</div>
+          <div class="partner"><i style="background:#5a5464"></i>无岸影像工坊</div>
+          <div class="partner"><i style="background:#8f6f8f"></i>白鹿康复中心</div>
+          <div class="partner"><i style="background:#2b2233"></i>地面艺术节</div>
+          <div class="partner"><i style="background:#c98a5a"></i>幕间文化基金</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 FAQ + 联系 -->
+<section class="section" id="faq" style="background:#fbf7f1;border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="sec-tag">HELP · 帮助</div>
+        <h2>歌舞团下流舞蹈内容常见问题</h2>
+        <p>关于观看、投稿、版权与合作的说明，点击问题展开答案。</p>
+      </div>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>平台上的歌舞团下流舞蹈视频都是正版吗？</summary>
+        <div class="faq-body">是。平台所有上线内容均为创作者原创或经授权发布，投稿时需提交演员授权与素材来源说明，审核通过后才会公开展示。</div>
+      </details>
+      <details class="faq">
+        <summary>观看高清视频需要付费吗？</summary>
+        <div class="faq-body">目前绝大多数内容免费开放，支持高清播放。部分特别企划的完整版可能采用会员制，具体以视频页标注为准。</div>
+      </details>
+      <details class="faq">
+        <summary>如何向平台投稿自己的作品？</summary>
+        <div class="faq-body">点击页面上方或创作者区的“我要投稿”按钮，填写作品信息与授权说明，编辑部会在七个工作日内回复。</div>
+      </details>
+      <details class="faq">
+        <summary>作品审核主要看哪些方面？</summary>
+        <div class="faq-body">主要看版权与演员授权、影像完成度、编排动机是否清晰。我们不以动作幅度作为判断标准，更重视作品的叙事诚意。</div>
+      </details>
+      <details class="faq">
+        <summary>可以申请成为签约创作者吗？</summary>
+        <div class="faq-body">可以。连续三个季度稳定更新、内容品质达标的作者可提交申请，通过后将获得设备支持与联合企划机会。</div>
+      </details>
+      <details class="faq">
+        <summary>如何参加「城市折返」创作挑战赛？</summary>
+        <div class="faq-body">在专题页查看报名要求，提交 3-8 分钟原创短片与创作说明即可。评选结果将在官方发布页集中公示。</div>
+      </details>
+      <details class="faq">
+        <summary>发现内容问题如何反馈？</summary>
+        <div class="faq-body">每支视频下方设有反馈入口，也可通过页脚的官方邮箱联系。我们会在两个工作日内处理并回复。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- M13 联系与投稿 -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="parse-wrap" style="display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;">
+      <div>
+        <div class="sec-tag">CONTACT · 联系</div>
+        <h2 style="margin:6px 0 12px;font-size:clamp(22px,2.4vw,28px);">与舞界线一起，把歌舞团下流舞蹈记录得更清楚</h2>
+        <p style="color:var(--ink-soft);font-size:14.5px;margin:0 0 14px;">无论是投稿、合作还是内容反馈，都欢迎通过官方渠道联系我们。平台承诺对所有来信在三个工作日内回复。</p>
+        <div class="meta-row" style="font-size:13.5px;color:#4a4453;">
+          <span>投稿邮箱：create@wujiexian.example</span>
+          <span>合作邮箱：partner@wujiexian.example</span>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <button class="btn btn-primary" data-open="submitModal">我要投稿 / 报名</button>
+        <button class="btn btn-ghost" data-open="feedbackModal">内容反馈与举报</button>
+        <button class="btn btn-ghost" data-share="舞界线官方网站">分享本页</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" style="width:34px;height:34px;font-size:15px;border-radius:10px;">舞</span>
+          <b style="color:#fff;font-size:17px;letter-spacing:1px;">舞界线</b>
+        </div>
+        <p>舞界线是专注歌舞团下流舞蹈的原创视频品牌官方网站，以专业、高清、正版的内容与持续运营的创作者社区，构建值得信赖的垂直内容生态。</p>
+        <p>官方网站 · 版权所有 · 持续运营中</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">视频库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#parse">关键词解析</a>
+      </div>
+      <div>
+        <h4>社区与帮助</h4>
+        <a href="#authors">创作者矩阵</a>
+        <a href="#comments">用户口碑</a>
+        <a href="#faq">帮助中心</a>
+        <a href="#contact">联系与投稿</a>
+      </div>
+      <div>
+        <h4>官方信息</h4>
+        <p style="margin:0 0 6px;">企业动态与官方发布请关注站内公告</p>
+        <p style="margin:0;">内容合规与版权合作<br>请通过官方邮箱联系</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 舞界线 官方网站 · 版权所有</span>
+      <span>备案号：京ICP备00000000号-1 · 持续运营中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <h3>投稿 / 报名</h3>
+    <p>填写基本信息，编辑部将在七个工作日内与你联系。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="你的昵称">
+    <label for="subWork">作品或意向</label>
+    <textarea id="subWork" rows="3" placeholder="作品链接 / 挑战赛报名 / 合作意向"></textarea>
+    <button class="btn btn-primary" id="submitSend">提交</button>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <h3>内容反馈与举报</h3>
+    <p>请简要描述问题，我们会尽快核查处理。</p>
+    <label for="fbText">反馈内容</label>
+    <textarea id="fbText" rows="4" placeholder="请描述具体内容与问题"></textarea>
+    <button class="btn btn-primary" id="feedbackSend">发送反馈</button>
+  </div>
+</div>
+
+<!-- 作者简介弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <button class="modal-close" data-close>×</button>
+    <h3 id="authorModalTitle">创作者简介</h3>
+    <p id="authorModalBody"></p>
+    <button class="btn btn-primary" data-close>知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '菜单 ×' : '菜单 ☰';
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单 ☰';
+      }
+    });
+  }
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchData = ['幕间视线','地面流线','折返','旧剧场开灯','十分钟热身课','慢速回放','林砚','许棠','白鹿工作室','城市折返创作挑战赛'];
+  if(searchInput){
+    searchInput.addEventListener('input', function(){
+      var q = searchInput.value.trim();
+      if(!q){
+        searchFeedback.classList.remove('show');
+        searchFeedback.innerHTML = '';
+        return;
+      }
+      var hits = searchData.filter(function(item){ return item.indexOf(q) !== -1; });
+      searchFeedback.classList.add('show');
+      if(hits.length){
+        searchFeedback.innerHTML = '找到 <b>' + hits.length + '</b> 条相关内容：' + hits.slice(0,4).join('、') + (hits.length > 4 ? ' 等' : '');
+      }else{
+        searchFeedback.innerHTML = '暂未找到与「' + q.replace(/[<>&]/g,'') + '」匹配的歌舞团下流舞蹈内容，试试其他关键词。';
+      }
+    });
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        e.preventDefault();
+        var q = searchInput.value.trim();
+        toast(q ? '已为你筛选关键词：' + q : '请输入搜索关键词');
+      }
+    });
+    document.addEventListener('click', function(e){
+      if(!e.target.closest('.search-box')) searchFeedback.classList.remove('show');
+    });
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.textContent = liked ? '♥ 已赞' : '♡ 点赞';
+      toast(liked ? '感谢点赞，已记录你的喜好' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('[data-save]');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* 分享：复制链接 */
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      var title = shareBtn.getAttribute('data-share') || '舞界线内容';
+      var text = '来自舞界线官方网站：' + title;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('分享文案已复制：' + title);
+        }).catch(function(){
+          toast('分享：' + title);
+        });
+      }else{
+        toast('分享：' + title);
+      }
+    }
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal = document.getElementById('authorModal');
+  var authorTitle = document.getElementById('authorModalTitle');
+  var authorBody = document.getElementById('authorModalBody');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-author]');
+    if(btn){
+      authorTitle.textContent = '创作者简介';
+      authorBody.textContent = btn.getAttribute('data-author');
+      authorModal.classList.add('show');
+    }
+  });
+
+  /* 通用弹窗 */
+  document.querySelectorAll('[data-open]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-open');
+      var modal = document.getElementById(id);
+      if(modal) modal.classList.add('show');
+    });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('click', function(e){
+    if(e.target.closest('[data-close]')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask) mask.classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 投稿提交 */
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var name = document.getElementById('subName').value.trim();
+      var work = document.getElementById('subWork').value.trim();
+      if(!name || !work){
+        toast('请填写称呼与作品信息');
+        return;
+      }
+      document.getElementById('submitModal').classList.remove('show');
+      document.getElementById('subName').value = '';
+      document.getElementById('subWork').value = '';
+      toast('投稿已收到，编辑部将尽快联系你');
+    });
+  }
+
+  /* 反馈提交 */
+  var feedbackSend = document.getElementById('feedbackSend');
+  if(feedbackSend){
+    feedbackSend.addEventListener('click', function(){
+      var text = document.getElementById('fbText').value.trim();
+      if(!text){
+        toast('请填写反馈内容');
+        return;
+      }
+      document.getElementById('feedbackModal').classList.remove('show');
+      document.getElementById('fbText').value = '';
+      toast('反馈已提交，感谢你的监督');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function runCounters(){
+    if(done) return;
+    var hero = document.getElementById('hero');
+    if(!hero) return;
+    var rect = hero.getBoundingClientRect();
+    if(rect.top < window.innerHeight && rect.bottom > 0){
+      done = true;
+      counters.forEach(function(el){
+        var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+        var cur = 0;
+        var step = Math.max(1, Math.floor(target / 40));
+        var t = setInterval(function(){
+          cur += step;
+          if(cur >= target){ cur = target; clearInterval(t); }
+          el.textContent = cur >= 10000 ? (cur/10000).toFixed(1)+'万' : cur;
+        }, 26);
+      });
+    }
+  }
+  window.addEventListener('scroll', runCounters, {passive:true});
+  window.addEventListener('load', runCounters);
+  runCounters();
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('nav.main-nav a');
+  var sections = [];
+  navLinks.forEach(function(a){
+    var id = a.getAttribute('href').slice(1);
+    var sec = document.getElementById(id);
+    if(sec) sections.push({a:a, sec:sec});
+  });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 150;
+    var current = sections[0];
+    sections.forEach(function(item){
+      if(item.sec.offsetTop <= pos) current = item;
+    });
+    navLinks.forEach(function(a){ a.classList.remove('active'); });
+    if(current) current.a.classList.add('active');
+  }, {passive:true});
+})();
+</script>
+</body>
+                                             </html>
